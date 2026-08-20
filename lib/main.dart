@@ -52,7 +52,7 @@ class ProfileScreen extends StatelessWidget {
               // PROFILE PICTURE
               const CircleAvatar(
                 radius: 55,
-                backgroundImage: AssetImage('images/profile_pic.jpg'),
+                backgroundImage: AssetImage('assets/images/profile_pic.jpg'),
               ),
               const SizedBox(height: 12),
 
