@@ -45415,7 +45415,7 @@ case 2:return A.J(o.at(-1),r)}})
 return A.L($async$r1,r)}}
 A.a5J.prototype={}
 A.rh.prototype={
-gmS(){return"images/profile_pic.jpg"},
+gmS(){return"assets/images/profile_pic.jpg"},
 a8j(a){var s,r={},q=a.a
 if(q==null)q=$.qW()
 r.a=r.b=null
